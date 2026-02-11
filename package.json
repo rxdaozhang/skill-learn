@@ -1,0 +1,23 @@
+{
+  "name": "skill-learn-installer",
+  "version": "0.1.0",
+  "description": "Install the skill-learn skill into Codex or Claude skills directory",
+  "type": "module",
+  "bin": {
+    "skill-learn-install": "bin/install.mjs"
+  },
+  "keywords": [
+    "codex",
+    "claude",
+    "skill",
+    "installer"
+  ],
+  "license": "MIT",
+  "files": [
+    "bin",
+    "skill-learn",
+    "skill-learn.skill",
+    "README.md",
+    "LICENSE"
+  ]
+}
