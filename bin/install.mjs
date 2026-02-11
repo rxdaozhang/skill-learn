@@ -37,12 +37,16 @@ function resolveInstallDir() {
 }
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
-const sourceDir = path.resolve(__dirname, '..', 'skill-learn');
+const sourceCandidates = [
+  path.resolve(__dirname, '..', 'skills', 'skill-learn'),
+  path.resolve(__dirname, '..', 'skill-learn')
+];
+const sourceDir = sourceCandidates.find((candidate) => fs.existsSync(candidate));
 const destRoot = resolveInstallDir();
 const destDir = path.join(destRoot, 'skill-learn');
 
-if (!fs.existsSync(sourceDir)) {
-  console.error(`Source skill directory not found: ${sourceDir}`);
+if (!sourceDir) {
+  console.error(`Source skill directory not found. Looked in:\n- ${sourceCandidates.join('\n- ')}`);
   process.exit(1);
 }
 

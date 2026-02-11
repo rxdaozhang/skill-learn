@@ -3,6 +3,11 @@
   "version": "0.1.0",
   "description": "Install the skill-learn skill into Codex or Claude skills directory",
   "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rxdaozhang/skill-learn.git"
+  },
+  "homepage": "https://github.com/rxdaozhang/skill-learn",
   "bin": {
     "skill-learn-install": "bin/install.mjs"
   },
@@ -10,12 +15,15 @@
     "codex",
     "claude",
     "skill",
-    "installer"
+    "installer",
+    "skills.sh",
+    "agent-skills",
+    "productivity"
   ],
   "license": "MIT",
   "files": [
     "bin",
-    "skill-learn",
+    "skills",
     "skill-learn.skill",
     "README.md",
     "LICENSE"

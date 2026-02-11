@@ -19,6 +19,18 @@ After you finish a task with another skill, invoke `skill-learn` to:
 
 ## Install
 
+### Recommended (skills.sh)
+
+```bash
+npx skills add rxdaozhang/skill-learn
+```
+
+Install a specific skill if needed:
+
+```bash
+npx skills add rxdaozhang/skill-learn --skill skill-learn
+```
+
 ### Option 1: npx from GitHub (no publish required)
 
 ```bash
@@ -56,10 +68,11 @@ npx skill-learn-installer --target=codex
 ## Repository Structure
 
 ```text
-skill-learn/
-  SKILL.md
-  references/
-    lesson-patterns.md
+skills/
+  skill-learn/
+    SKILL.md
+    references/
+      lesson-patterns.md
 bin/
   install.mjs
 skill-learn.skill
@@ -67,9 +80,18 @@ skill-learn.skill
 
 ## Manual Install
 
-Copy the `skill-learn/` folder to one of:
+Copy the `skills/skill-learn/` folder to one of:
 - `$CODEX_HOME/skills/skill-learn`
 - `~/.agents/skills/skill-learn`
+
+## Changelog
+
+### v0.1.0 - 2026-02-11
+
+- Initial public release
+- Added `skill-learn` skill for post-task self-improvement
+- Added `npx` installer and GitHub install path
+- Added skills.sh install instructions
 
 ## License
 
